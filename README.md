@@ -1,13 +1,13 @@
 # סגל אוטומציות · האתר
 
-האתר הראשי של סגל אוטומציות: https://segalautomations.cloud
+האתר הראשי של סגל אוטומציות: https://segalautomations.com
 
 - `src/` מקור הדפים (site.html הוא דף הבית). עורכים כאן.
 - `site/` מה שמוגש בפועל. נוצר מ-`src` עם `python3 tools/build.py`, שמוציא את הקוד מהדפים לקבצים ב-`js/` (בשביל CSP קשיחה).
-- `deploy/docker-compose.yml` הגשה בשרת: מושך את המאגר כל דקה ומגיש עם nginx מאחורי Traefik.
-- `n8n/` קוד התהליך של טופס הפניות (פניות נשמרות בטבלה ב-n8n ובלוח הלידים ב-Airtable, ומייל לאריה).
+- הגשה: Cloudflare Pages (פרויקט segal-site), מתיקיית `site/`. כל שמירה ב-main עולה לאתר תוך כדקה. כותרות האבטחה ב-`site/_headers`.
+- `functions/api/lead.js` טופס הפניות: בודק את הפרטים ומעביר לאוטומציה ב-Airtable, שיוצרת ליד בלוח הלידים ושולחת מייל לאריה. כתובת האוטומציה שמורה כסוד `AIRTABLE_HOOK` בהגדרות הפרויקט ב-Cloudflare.
 
-אין במאגר סודות: כתובת ה-webhook של הטופס ציבורית ממילא, ומוגנת בבדיקת מקור, מלכודת לבוטים ובדיקת שדות.
+אין במאגר סודות. הטופס מוגן בבדיקת מקור, מלכודת לבוטים ובדיקת שדות.
 
 ## קרדיט לתמונות
 התמונות ב-`site/img/hx/` מ-Unsplash (רישיון Unsplash: שימוש חופשי, גם מסחרי, בלי חובת קרדיט). צלמים: Ryan Stone, Polina Kuzovkova, The Anam, Clay Banks, Iglucraft, Ella Olsson, Orkun Orcan, Tim Toomey, iman zaker, ABHISHEK HAJARE, Laura Peruchi, Reshma Mallecha, Antonio Groß, Alex Marc Wagner, Nina Mercado, Cecep Rahmat, Rohit Choudhari, Sander Yigin, Artem Balashevsky, Kasem Sleem (הכנרת).

@@ -24,7 +24,7 @@ function procUpd(){
 }
 addEventListener('scroll',procUpd,{passive:true});addEventListener('resize',procUpd);procUpd();
 /* lead form */
-const LEAD_URL='https://n8n.srv1187730.hstgr.cloud/webhook/segal-lead';
+const LEAD_URL='/api/lead';
 const f=$('lead'),err=$('ferr'),nm=$('fname'),ph=$('fphone'),btn=$('send');
 const phoneOk=v=>/^0\d{8,9}$/.test(v.replace(/[\s-]/g,''));
 ph.addEventListener('input',()=>{if(ph.getAttribute('aria-invalid')==='true'&&phoneOk(ph.value)){ph.removeAttribute('aria-invalid');err.textContent=''}});
@@ -34,7 +34,7 @@ f.addEventListener('submit',ev=>{
   if(!nm.value.trim()){nm.setAttribute('aria-invalid','true');err.textContent='נא למלא שם.';nm.focus();return}
   if(!phoneOk(ph.value)){ph.setAttribute('aria-invalid','true');err.textContent='נא לבדוק את מספר הטלפון: 9 או 10 ספרות, מתחיל ב-0.';ph.focus();return}
   err.textContent='';btn.disabled=true;btn.classList.add('busy');$('sendt').textContent='שולח...';
-  // הפנייה נשמרת בטבלה ב-n8n ומייל יוצא לאריה (תהליך "סגל אוטומציות · פניות מהאתר")
+  // הפנייה עוברת לפונקציה /api/lead (functions/api/lead.js), משם ללוח הלידים ב-Airtable ומייל לאריה
   const fail=()=>{btn.disabled=false;btn.classList.remove('busy');$('sendt').textContent='שליחת הפרטים';err.textContent='השליחה לא הצליחה. ניתן לנסות שוב, או לכתוב בוואטסאפ ל-052-7178299.'};
   fetch(LEAD_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:nm.value,phone:ph.value,message:$('fmsg').value,website:$('fweb').value,source:'אתר · '+(location.hash||'דף הבית')})})
     .then(r=>r.json().catch(()=>({})).then(j=>{if(r.ok){$('done').classList.add('show');$('done').focus()}else if(j.message){btn.disabled=false;btn.classList.remove('busy');$('sendt').textContent='שליחת הפרטים';err.textContent=j.message}else fail()}))

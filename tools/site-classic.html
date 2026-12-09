@@ -73,7 +73,6 @@ h1 .dot{color:var(--accent)}
 .fx{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-events:none}
 .pw{position:absolute;inset:0;transition:filter 1.6s ease}
 .pw .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.live{position:absolute;inset:0;background:url(img/desk-ai.webp) 0 0/100% 100% no-repeat;pointer-events:none}
 .sway-shadow{filter:url(#fShadow);-webkit-mask-image:radial-gradient(13% 25% at 28% 40%,#000 45%,transparent 100%);mask-image:radial-gradient(13% 25% at 28% 40%,#000 45%,transparent 100%)}
 .sway-plant{filter:url(#fPlant);-webkit-mask-image:radial-gradient(15% 30% at 12% 33%,#000 50%,transparent 100%);mask-image:radial-gradient(15% 30% at 12% 33%,#000 50%,transparent 100%)}
 .sunpatch{position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light;background:radial-gradient(22% 30% at 40% 30%,rgba(255,226,170,.55),transparent 70%);animation:drift 14s ease-in-out infinite alternate}
@@ -468,6 +467,8 @@ h1 .dot{color:var(--accent)}
 @keyframes draw{to{stroke-dashoffset:0}}
 .done h3{margin:16px 0 6px}
 .done p{margin:0;color:#46566B}
+.done .dwa{margin-top:18px;background:#16202E;color:#fff;border-color:#16202E}
+.foot .credit{flex-basis:100%;margin:0;font-size:12.5px}
 @media(max-width:900px){.cpanel{grid-template-columns:1fr}}
 @media(max-width:520px){.cpanel{border-radius:20px}}
 
@@ -766,7 +767,6 @@ h1 .dot{color:var(--accent)}
 <section class="work" id="work" aria-labelledby="workh">
   <div class="wrap">
     <div class="whead">
-      <p class="label">פרויקטים</p>
       <h2 id="workh">לא רק צילומי מסך: מערכות שניתן לנסות</h2>
       <p>שני פרויקטי קונספט: מערכות מלאות שנבנו לעסקים לדוגמה. ניתן להיכנס ולנסות בעצמך.</p>
     </div>
@@ -849,7 +849,6 @@ h1 .dot{color:var(--accent)}
 <section class="blk" id="what" aria-labelledby="whath">
   <div class="wrap">
     <div class="sech rv">
-      <p class="label">מה ניתן לבנות</p>
       <h2 id="whath">כל מה שהעסק מנהל היום בטבלאות, בהודעות ובזיכרון</h2>
       <p>כל מערכת נבנית לפי הדרך שבה העסק שלך עובד. אלה התחומים שחוזרים כמעט בכל פרויקט.</p>
     </div>
@@ -864,7 +863,7 @@ h1 .dot{color:var(--accent)}
           </div>
           <div class="srcs"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18"/></svg>אתר</span><span><svg viewBox="0 0 24 24"><path d="M4 5h16v10.5H9.5L5 19.5V15.5H4z"/></svg>וואטסאפ</span><span><svg viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5.5a2 2 0 0 1 2-2z"/></svg>טלפון</span><span><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>המלצה</span></div>
         </div></div>
-        <div class="ap-txt"><span class="ap-tag"><span class="ti"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.8c1.7.8 2.7 2.5 3 5.2"/></svg></span>01 · לקוחות</span><h3>לקוחות ופניות</h3><p>כל פנייה נכנסת למקום אחד, עם היסטוריה מלאה ומעקב עד הסגירה.</p><ul class="pts"><li>מכל ערוץ</li><li>תזכורת לחזור</li><li>שלבים בצבעים</li></ul></div>
+        <div class="ap-txt"><span class="ap-tag"><span class="ti"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.8c1.7.8 2.7 2.5 3 5.2"/></svg></span>לקוחות</span><h3>לקוחות ופניות</h3><p>כל פנייה נכנסת למקום אחד, עם היסטוריה מלאה ומעקב עד הסגירה.</p><ul class="pts"><li>מכל ערוץ</li><li>תזכורת לחזור</li><li>שלבים בצבעים</li></ul></div>
       </li>
       <li class="ap c2" tabindex="0" aria-expanded="false">
         <div class="ap-art" aria-hidden="true"><div class="vg">
@@ -875,7 +874,7 @@ h1 .dot{color:var(--accent)}
           </div>
           <div class="vc ms"><span class="d ok"></span><i></i><span class="d ok"></span><i></i><span class="d ok"></span><i class="g"></i><span class="d"></span><small>מקדמה · שלב 2 · שלב 3 · מסירה</small></div>
         </div></div>
-        <div class="ap-txt"><span class="ap-tag"><span class="ti"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15h4"/></svg></span>02 · כסף</span><h3>הזמנות ותשלומים</h3><p>הצעות מחיר, הזמנות, תשלומים וקבלות, מחוברים זה לזה.</p><ul class="pts"><li>קבלה אוטומטית</li><li>מעקב יתרות</li><li>תשלום בקישור</li></ul></div>
+        <div class="ap-txt"><span class="ap-tag"><span class="ti"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15h4"/></svg></span>כסף</span><h3>הזמנות ותשלומים</h3><p>הצעות מחיר, הזמנות, תשלומים וקבלות, מחוברים זה לזה.</p><ul class="pts"><li>קבלה אוטומטית</li><li>מעקב יתרות</li><li>תשלום בקישור</li></ul></div>
       </li>
       <li class="ap c3" tabindex="0" aria-expanded="false">
         <div class="ap-art" aria-hidden="true"><div class="vg">
@@ -888,14 +887,14 @@ h1 .dot{color:var(--accent)}
           </div>
           <div class="slog"><i></i>יומן שליחות: 3 מתוך 3 יצאו · 08:02</div>
         </div></div>
-        <div class="ap-txt"><span class="ap-tag"><span class="ti"><svg viewBox="0 0 24 24"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"/></svg></span>03 · אוטומציה</span><h3>תזכורות והודעות</h3><p>מיילים והודעות שיוצאים בזמן הנכון, ללקוחות, לצוות ולספקים.</p><ul class="pts"><li>בזמן הנכון</li><li>בלי לשכוח</li><li>יומן שליחות</li></ul></div>
+        <div class="ap-txt"><span class="ap-tag"><span class="ti"><svg viewBox="0 0 24 24"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"/></svg></span>אוטומציה</span><h3>תזכורות והודעות</h3><p>מיילים והודעות שיוצאים בזמן הנכון, ללקוחות, לצוות ולספקים.</p><ul class="pts"><li>בזמן הנכון</li><li>בלי לשכוח</li><li>יומן שליחות</li></ul></div>
       </li>
       <li class="ap c4" tabindex="0" aria-expanded="false">
         <div class="ap-art" aria-hidden="true"><div class="vg">
           <div class="kp"><div class="vc"><small>פניות השבוע</small><b>12</b><span class="up">▲ 18%</span></div><div class="vc"><small>הכנסות החודש</small><b>43,000 ₪</b><span class="up">▲ 9%</span></div></div>
           <div class="vc chart"><small>הכנסות לפי שבוע</small><svg viewBox="0 0 300 80" preserveAspectRatio="none"><defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B8BF6" stop-opacity=".35"/><stop offset="1" stop-color="#3B8BF6" stop-opacity="0"/></linearGradient></defs><path class="area" d="M300 62 L250 54 L200 58 L150 38 L100 44 L50 22 L0 12 L0 80 L300 80Z"/><path class="ln" pathLength="1" d="M300 62 L250 54 L200 58 L150 38 L100 44 L50 22 L0 12"/></svg><div class="ax"><span>לפני חודש וחצי</span><span>השבוע</span></div></div>
         </div></div>
-        <div class="ap-txt"><span class="ap-tag"><span class="ti"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>04 · שליטה</span><h3>דוחות ותמונת מצב</h3><p>מסך בית שמראה מה מחכה לטיפול היום, ודוח שמגיע לבד.</p><ul class="pts"><li>מסך בית לכל תפקיד</li><li>דוח בוקר במייל</li><li>גרפים חיים</li></ul></div>
+        <div class="ap-txt"><span class="ap-tag"><span class="ti"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>שליטה</span><h3>דוחות ותמונת מצב</h3><p>מסך בית שמראה מה מחכה לטיפול היום, ודוח שמגיע לבד.</p><ul class="pts"><li>מסך בית לכל תפקיד</li><li>דוח בוקר במייל</li><li>גרפים חיים</li></ul></div>
       </li>
     </ul>
   </div>
@@ -904,7 +903,6 @@ h1 .dot{color:var(--accent)}
 <section class="blk" id="process" aria-labelledby="proch" style="padding-top:0">
   <div class="wrap">
     <div class="sech rv">
-      <p class="label">איך עובדים</p>
       <h2 id="proch">ארבעה שלבים, ובכל אחד יודעים מה הלאה</h2>
       <p>תהליך קבוע מהשיחה הראשונה ועד שהמערכת עובדת אצלך.</p>
     </div>
@@ -924,8 +922,7 @@ h1 .dot{color:var(--accent)}
 <section class="blk" id="faq" aria-labelledby="faqh" style="padding-top:0">
   <div class="wrap faqw">
     <div class="sech rv">
-      <p class="label">שאלות נפוצות</p>
-      <h2 id="faqh">לפני שמתחילים</h2>
+      <h2 id="faqh">שאלות לפני שמתחילים</h2>
       <p>לא מצאת תשובה? ניתן לשאול בשיחת ההיכרות.</p>
     </div>
     <div class="faq rv">
@@ -942,7 +939,6 @@ h1 .dot{color:var(--accent)}
   <div class="wrap">
     <div class="cpanel rv">
       <div>
-        <p class="label">שיחת היכרות</p>
         <h2 id="conth">נבדוק יחד מה כדאי לבנות קודם</h2>
         <p class="clead">שיחה קצרה, בלי התחייבות. בסופה תדע אם מערכת כזו מתאימה לעסק שלך, ומאיפה נכון להתחיל.</p>
         <ol class="next">
@@ -968,7 +964,8 @@ h1 .dot{color:var(--accent)}
         <div class="done" id="done" tabindex="-1">
           <svg width="64" height="64" viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="rgba(63,217,198,.22)"/><path d="M23 39l10 10 20-22" fill="none" stroke="#16A394" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h3>הפרטים התקבלו</h3>
-          <p>נחזור אליך לתיאום שיחה קצרה.</p>
+          <p>נחזור אליך בטלפון שהשארת, לתיאום שיחה קצרה.</p>
+          <a class="btn wa dwa" href="https://wa.me/972527178299" target="_blank" rel="noopener">להמשך בוואטסאפ</a>
         </div>
       </form>
     </div>
@@ -980,6 +977,7 @@ h1 .dot{color:var(--accent)}
     <img class="logo lt" src="assets/segal-wordmark.svg" alt="סגל אוטומציות" width="50" height="24"><img class="logo dk" src="assets/segal-wordmark-dark-bg.svg" alt="סגל אוטומציות" width="50" height="24">
     <nav aria-label="קישורים בתחתית"><a href="#work">פרויקטים</a><a href="#process">איך עובדים</a><a href="#faq">שאלות נפוצות</a><a href="#contact">יצירת קשר</a><a href="accessibility.html">הצהרת נגישות</a><a href="privacy.html">מדיניות פרטיות</a></nav>
     <span class="cr">© סגל אוטומציות · אריה סגל</span>
+    <p class="credit">צילומי הרכבים בדוגמת המוסך: <a href="https://commons.wikimedia.org/wiki/File:2017_hyundai_i30_front-side.jpg" rel="noopener">Ki hoon</a>, <a href="https://commons.wikimedia.org/wiki/File:Lateral_Toyota_Corolla_Hybrid_CRI_10_2021_1613.jpg" rel="noopener">Mariordo</a>, ברישיון <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.he" rel="noopener">CC BY-SA 4.0</a>, נחתכו והוקטנו.</p>
   </div>
 </footer>
 <div class="dock" id="dock"><a class="btn pri" href="#contact">לתיאום שיחת היכרות</a></div>
@@ -1129,7 +1127,7 @@ f.addEventListener('submit',ev=>{
   if(!nm.value.trim()){nm.setAttribute('aria-invalid','true');err.textContent='נא למלא שם.';nm.focus();return}
   if(!phoneOk(ph.value)){ph.setAttribute('aria-invalid','true');err.textContent='נא לבדוק את מספר הטלפון: 9 או 10 ספרות, מתחיל ב-0.';ph.focus();return}
   err.textContent='';btn.disabled=true;btn.classList.add('busy');$('sendt').textContent='שולח...';
-  // הפנייה נשמרת בטבלה ב-n8n ומייל יוצא לאריה (תהליך "סגל אוטומציות · פניות מהאתר")
+  // הפנייה עוברת לפונקציה /api/lead (functions/api/lead.js), משם ללוח הלידים ב-Airtable ומייל לאריה
   const fail=()=>{btn.disabled=false;btn.classList.remove('busy');$('sendt').textContent='שליחת הפרטים';err.textContent='השליחה לא הצליחה. ניתן לנסות שוב, או לכתוב בוואטסאפ ל-052-7178299.'};
   fetch(LEAD_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:nm.value,phone:ph.value,message:$('fmsg').value,website:$('fweb').value,source:'אתר · '+(location.hash||'דף הבית')})})
     .then(r=>r.json().catch(()=>({})).then(j=>{if(r.ok){$('done').classList.add('show');$('done').focus()}else if(j.message){btn.disabled=false;btn.classList.remove('busy');$('sendt').textContent='שליחת הפרטים';err.textContent=j.message}else fail()}))

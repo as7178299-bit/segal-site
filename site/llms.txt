@@ -1,0 +1,28 @@
+# סגל אוטומציות (Segal Automations)
+
+> סגל אוטומציות בונה לעסקים בישראל מערכות ניהול ואוטומציה בהתאמה אישית: מערכת אחת ללקוחות, להזמנות ולתשלומים, עם תזכורות והודעות שיוצאות לבד. העבודה כוללת אפיון, עיצוב, פיתוח ומסירה מלאה של המערכת לעסק.
+
+Segal Automations builds custom management and automation systems for businesses in Israel: one system for customers, orders and payments, with reminders and messages sent automatically. Services: specification, design, development and full handover. The site is in Hebrew.
+
+## מה ניתן לבנות
+- לקוחות ופניות: כל פנייה במקום אחד, עם היסטוריה ומעקב עד הסגירה.
+- הזמנות ותשלומים: הצעות מחיר, הזמנות, תשלומים וקבלות, מחוברים זה לזה.
+- תזכורות והודעות: מיילים והודעות שיוצאים בזמן הנכון, ללקוחות, לצוות ולספקים.
+- דוחות ותמונת מצב: מסך שמראה מה מחכה לטיפול, ודוחות שמגיעים לבד.
+
+## איך עובדים
+ארבעה שלבים: אפיון, עיצוב, פיתוח ומסירה. המחיר נקבע אחרי האפיון, בהצעה גלובלית עם אבני דרך. עלויות חודשיות של שירותים חיצוניים (אחסון, שליחת מיילים) מפורטות מראש בהצעה.
+
+## פרויקטים לדוגמה (פרויקטי קונספט עם נתונים בדויים)
+- [אור הספר](https://orhasefer.segalautomations.com): מערכת הזמנת ספרי לימוד למוסד חינוך, שניתן לנסות.
+- [עלווה](https://alva.segalautomations.com): אתר לכפר נופש.
+
+## יצירת קשר
+- אתר: https://segalautomations.com
+- טלפון ווואטסאפ: 052-7178299
+- דוא"ל: segalautomations@gmail.com
+
+## עמודים
+- [דף הבית](https://segalautomations.com/)
+- [הצהרת נגישות](https://segalautomations.com/accessibility)
+- [מדיניות פרטיות](https://segalautomations.com/privacy)

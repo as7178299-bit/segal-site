@@ -19,8 +19,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#16202E">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/rubik-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/rubik.css">
 <style>
 /* VOICE: warm, personal, calm — a craftsman's desk, not a software ad
    IDEA: one day at a small business desk; the logo's dot runs the loop while the owner rests
@@ -1554,8 +1554,8 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
         <p class="priv">הפרטים משמשים רק כדי לחזור אליך, ולא מועברים לאף גורם. <a href="privacy.html" style="color:inherit">מדיניות פרטיות</a></p>
         <div class="done" id="done" tabindex="-1">
           <svg width="64" height="64" viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="rgba(63,217,198,.22)"/><path d="M23 39l10 10 20-22" fill="none" stroke="#16A394" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <h3>הפרטים התקבלו</h3>
-          <p>נחזור אליך בטלפון שהשארת, לתיאום שיחה קצרה.</p>
+          <h3>תודה, הפרטים התקבלו</h3>
+          <p>נחזור אליך בהקדם בטלפון שהשארת, לתיאום שיחה קצרה.</p>
           <a class="btn wa dwa" href="https://wa.me/972527178299" target="_blank" rel="noopener">להמשך בוואטסאפ</a>
         </div>
       </form>
@@ -1751,5 +1751,7 @@ if(matchMedia('(hover: hover) and (pointer: fine)').matches){
 }
 })();
 </script>
+<link rel="stylesheet" href="bot/segal-bot.css?v=BOTCSS">
+<script src="bot/segal-bot.js?v=BOTJS" defer></script>
 </body>
 </html>

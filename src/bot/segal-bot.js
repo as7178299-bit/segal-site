@@ -268,7 +268,7 @@ async function answer(it) {
   for (const p of it.a) {
     if (p === 'PROCESS') await sayRich(processHtml());
     else if (p === 'WHAT') await sayRich(whatHtml());
-    else if (p === 'DEMOS') { await say('שני פרויקטי קונספט, שנבנו לעסקים לדוגמה:'); await sayRich(demosHtml()); }
+    else if (p === 'DEMOS') { await say('מערכות מלאות שנבנו לעסקים לדוגמה, וניתן לנסות בעצמך:'); await sayRich(demosHtml()); }
     else await say(p);
   }
   /* אחרי שלוש תשובות בלי פנייה, הצעה אחת לשיחה ישירה */

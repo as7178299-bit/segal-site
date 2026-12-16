@@ -121,6 +121,7 @@
 .x-gban .x-o2{display:none}.hx-stage.x-p2 .x-gban b.x-o1{display:none}.hx-stage.x-p2 .x-gban b.x-o2{display:block;color:#3DDC84}
 .x-gar-k{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;overflow:hidden}
 .x-cimg{display:block;height:54px;margin:-8px -9px 7px;border-radius:9px 9px 0 0;background:var(--p) center/cover}
+.x-cimg.x-csil{background:url(img/hx/car-sil.svg) 50% 62%/auto 64% no-repeat,radial-gradient(60% 22% at 50% 88%,rgba(0,0,0,.45),transparent 70%),linear-gradient(180deg,#3B4A5E,#1F2733)}
 .x-gar .x-col{background:#1B1F26;border-radius:12px;padding:9px;display:flex;flex-direction:column;gap:7px}
 .x-gar .x-col p{margin:0 0 2px;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:500}
 .x-gar .x-col p i{width:8px;height:8px;border-radius:50%;background:var(--c)}

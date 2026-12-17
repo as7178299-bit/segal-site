@@ -15,14 +15,16 @@ const secIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)link
 const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach((el,i)=>{if(el.parentElement.classList.contains('caps'))el.style.transitionDelay=(i%4)*90+'ms';rio.observe(el)});
 /* process line fills right-to-left with the scroll */
-const proc=$('proc'),steps=[...proc.children];
+const proc=$('proc'),steps=[...proc.querySelectorAll(':scope>li')];
+function procLen(){const d=steps.map(li=>li.querySelector('.dot').getBoundingClientRect()),a=d[0],z=d[d.length-1];
+  proc.style.setProperty('--len',Math.round(Math.abs(z.left-a.left)>Math.abs(z.top-a.top)?Math.abs(z.left-a.left):Math.abs(z.top-a.top))+'px')}
 function procUpd(){
   const r=proc.getBoundingClientRect(),vh=innerHeight;
   let p=reduce?1:Math.min(1,Math.max(0,(vh*.8-r.top)/(r.height+vh*.35)));
   proc.style.setProperty('--p',p.toFixed(3));
   steps.forEach((li,i)=>li.classList.toggle('on',p>=i/(steps.length-1)-.02));
 }
-addEventListener('scroll',procUpd,{passive:true});addEventListener('resize',procUpd);procUpd();
+addEventListener('scroll',procUpd,{passive:true});addEventListener('resize',()=>{procLen();procUpd()});procLen();procUpd();addEventListener('load',procLen);
 /* lead form */
 const LEAD_URL='/api/lead';
 const f=$('lead'),err=$('ferr'),nm=$('fname'),ph=$('fphone'),btn=$('send');

@@ -1,5 +1,5 @@
-/* דשבורד אור הספר: המספרים נספרים מאפס והטבעת והפסים מתמלאים, פעם אחת כשהכרטיס נכנס למסך */
-(()=>{const d=document.querySelector('.dsh');if(!d||matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver'in window))return;
+/* חלון ההנהלה של אור הספר: המספרים נספרים מאפס והטבעת והפסים מתמלאים, פעם אחת כשהכרטיס נכנס למסך */
+(()=>{const d=document.querySelector('.dw');if(!d||matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver'in window))return;
 const nums=[...d.querySelectorAll('[data-n]')],fmt=n=>n.toLocaleString('en-US');
 const put=(el,v)=>{el.textContent=(el.dataset.p||'')+fmt(v)+(el.dataset.s||'')};
 d.classList.add('armed');nums.forEach(el=>put(el,0));

@@ -37,9 +37,9 @@ f.addEventListener('submit',ev=>{
   if(!phoneOk(ph.value)){ph.setAttribute('aria-invalid','true');err.textContent='נא לבדוק את מספר הטלפון: 9 או 10 ספרות, מתחיל ב-0.';ph.focus();return}
   err.textContent='';btn.disabled=true;btn.classList.add('busy');$('sendt').textContent='שולח...';
   // הפנייה עוברת לפונקציה /api/lead (functions/api/lead.js), משם ללוח הלידים ב-Airtable ומייל לאריה
-  const fail=()=>{btn.disabled=false;btn.classList.remove('busy');$('sendt').textContent='שליחת הפרטים';err.textContent='השליחה לא הצליחה. ניתן לנסות שוב, או לכתוב בוואטסאפ ל-052-7178299.'};
+  const fail=()=>{btn.disabled=false;btn.classList.remove('busy');$('sendt').textContent='שליחה, ונחזור אליך';err.textContent='השליחה לא הצליחה. ניתן לנסות שוב, או לכתוב בוואטסאפ ל-052-7178299.'};
   fetch(LEAD_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:nm.value,phone:ph.value,message:$('fmsg').value,website:$('fweb').value,source:'אתר · '+(location.hash||'דף הבית')})})
-    .then(r=>r.json().catch(()=>({})).then(j=>{if(r.ok){$('done').classList.add('show');$('done').focus()}else if(j.message){btn.disabled=false;btn.classList.remove('busy');$('sendt').textContent='שליחת הפרטים';err.textContent=j.message}else fail()}))
+    .then(r=>r.json().catch(()=>({})).then(j=>{if(r.ok){$('done').classList.add('show');$('done').focus()}else if(j.message){btn.disabled=false;btn.classList.remove('busy');$('sendt').textContent='שליחה, ונחזור אליך';err.textContent=j.message}else fail()}))
     .catch(fail);
 });
 }

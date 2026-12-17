@@ -678,7 +678,7 @@ h1 .dot{color:var(--accent)}
 .x-p-btn.x-dk{background:#A3E635;color:#0B1437}.x-p-btn.x-b.x-dk{background:#2BA36B;color:#fff}
 
 /* כרטיסי אוטומציה צפים */
-.hx-card{position:absolute;z-index:3;top:0;left:0;display:flex;align-items:center;gap:10px;padding:11px 13px;white-space:nowrap;background:#fff;color:#16202E;border-radius:14px;box-shadow:0 24px 50px -18px rgba(0,0,0,.6);font-size:13px;opacity:0;transform:translateY(12px) scale(.97);transition:opacity .45s ease,transform .55s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.hx-card{position:absolute;z-index:3;top:0;left:0;display:flex;align-items:center;gap:10px;padding:11px 13px;white-space:nowrap;background:#fff;color:#16202E;border-radius:14px;box-shadow:0 24px 50px -18px rgba(0,0,0,.6);font-size:13px;opacity:0;transform:translateY(12px);transition:opacity .45s ease,transform .55s cubic-bezier(.2,.8,.2,1);pointer-events:none;will-change:transform,opacity}
 .hx-card.x-on{opacity:1;transform:none}
 .hx-card small{display:block;color:#46566B;font-size:12px}
 .hx-card b{font-weight:700}
@@ -1079,12 +1079,12 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
             <div class="x-menu">
               <div class="x-mtabs"><span class="x-cur">כל המנות</span><span>ראשונות</span><span>עיקריות</span><span>קינוחים</span></div>
               <div class="x-dishes">
-                <span class="x-dish x-sel" style="--p:url(img/hx/cat-fish.webp)"><em>ראשונה</em><b>סלמון בעשבי תיבול</b></span>
-                <span class="x-dish" style="--p:url(img/hx/cat-salmon.webp)"><em>ראשונה</em><b>סלמון על קינואה</b></span>
-                <span class="x-dish x-sel" style="--p:url(img/hx/cat-steak.webp)"><em>עיקרית</em><b>אנטריקוט על הגריל</b></span>
-                <span class="x-dish x-sel" style="--p:url(img/hx/cat-meat.webp)"><em>עיקרית</em><b>צלי בקר ותפוחי אדמה</b></span>
-                <span class="x-dish x-pk" style="--p:url(img/hx/cat-mousse.webp)"><em>קינוח</em><b>מוס שוקולד</b></span>
-                <span class="x-dish" style="--p:url(img/hx/cat-dessert.webp)"><em>קינוח</em><b>קרם פירות יער</b></span>
+                <span class="x-dish x-sel" data-lz="--p:url(img/hx/cat-fish.webp)"><em>ראשונה</em><b>סלמון בעשבי תיבול</b></span>
+                <span class="x-dish" data-lz="--p:url(img/hx/cat-salmon.webp)"><em>ראשונה</em><b>סלמון על קינואה</b></span>
+                <span class="x-dish x-sel" data-lz="--p:url(img/hx/cat-steak.webp)"><em>עיקרית</em><b>אנטריקוט על הגריל</b></span>
+                <span class="x-dish x-sel" data-lz="--p:url(img/hx/cat-meat.webp)"><em>עיקרית</em><b>צלי בקר ותפוחי אדמה</b></span>
+                <span class="x-dish x-pk" data-lz="--p:url(img/hx/cat-mousse.webp)"><em>קינוח</em><b>מוס שוקולד</b></span>
+                <span class="x-dish" data-lz="--p:url(img/hx/cat-dessert.webp)"><em>קינוח</em><b>קרם פירות יער</b></span>
               </div>
             </div>
             <div class="x-msum">
@@ -1101,7 +1101,7 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
         <!-- 2 · מוסך -->
         <div class="x-ui x-sc x-gar" data-i="2">
           <div class="x-ui-top"><span class="x-mono">מ</span><b>לוח עבודה · מוסך</b><span class="x-sp"></span><span class="x-pill">היום · 8 רכבים</span><span class="x-av">ע</span></div>
-          <div class="x-ui-b x-gar-w"><div class="x-gban" style="--p:url(img/hx/gar-tools2.webp)"><span><small>רכבים היום</small><b>8</b></span><span><small>מוכנים לאיסוף</small><b class="x-o1">1</b><b class="x-o2">2</b></span><span><small>הכנסות היום</small><b class="x-o1">4,760 ₪</b><b class="x-o2">6,240 ₪</b></span></div><div class="x-gar-k">
+          <div class="x-ui-b x-gar-w"><div class="x-gban" data-lz="--p:url(img/hx/gar-tools2.webp)"><span><small>רכבים היום</small><b>8</b></span><span><small>מוכנים לאיסוף</small><b class="x-o1">1</b><b class="x-o2">2</b></span><span><small>הכנסות היום</small><b class="x-o1">4,760 ₪</b><b class="x-o2">6,240 ₪</b></span></div><div class="x-gar-k">
             <div class="x-col"><p><i style="--c:#8B95A5"></i>התקבל<em>3</em></p>
               <div class="x-car"><span class="x-cth x-sil" style="--cc:#3A4250"></span><span class="x-plate">58-211-73</span><b>יונדאי i30</b><small>טיפול 30,000</small></div>
               <div class="x-car"><span class="x-cth x-sil" style="--cc:#5B6B80"></span><span class="x-plate">71-904-22</span><b>סקודה אוקטביה</b><small>נורת מנוע</small></div>
@@ -1136,7 +1136,7 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
         <div class="x-ui x-sc x-mov" data-i="4">
           <div class="x-ui-top"><span class="x-mono">ה</span><b>מסלול יומי · רכב 3</b><span class="x-sp"></span><span class="x-pill"><b class="x-o1">13</b><b class="x-o2">14</b> מתוך 18 נמסרו</span><span class="x-av">ר</span></div>
           <div class="x-ui-b x-mov-g">
-            <div class="x-map" style="--p:url(img/hx/map-rehovot.webp)">
+            <div class="x-map" data-lz="--p:url(img/hx/map-rehovot.webp)">
               <svg viewBox="0 0 768 768" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
                 <path class="x-route" d="M205 322 L410 128 L470 250 L548 520 L690 506 L700 585"/>
                 <path class="x-route x-done" pathLength="1" d="M205 322 L410 128 L470 250 L548 520 L690 506"/>
@@ -1146,7 +1146,7 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
               </svg>
               <span class="x-osm">© OpenStreetMap</span>
             </div>
-            <div class="x-mov-s"><div class="x-veh" style="--p:url(img/hx/mov-truck1.webp)"><b>רכב 3 · משאית 12 טון</b><small>נהג: רוני · 18 משלוחים היום</small></div>
+            <div class="x-mov-s"><div class="x-veh" data-lz="--p:url(img/hx/mov-truck1.webp)"><b>רכב 3 · משאית 12 טון</b><small>נהג: רוני · 18 משלוחים היום</small></div>
               <div class="x-stop x-dn"><b>דרך יבנה 40, רחובות</b><small>נמסר · 08:52</small></div>
               <div class="x-stop x-dn"><b>הרצל 120</b><small>נמסר · 09:31</small></div>
               <div class="x-stop x-dn"><b>הרצל 186</b><small>נמסר · 10:04</small></div>
@@ -1168,12 +1168,12 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
           <div class="x-push"><span class="x-mono" style="background:#FFD7C2;color:#B84A1C">כ</span><span><b>צימרי הכנרת · ההזמנה אושרה</b><small>הגעה מ-15:00 · קוד לדלת 4729</small></span></div>
         </div>
         <div class="x-pui x-sc x-cat" data-i="1"><div class="x-p-h"><small>חתונת משפחת לוי · ג' כסלו</small><b>התפריט שלכם</b></div>
-          <div class="x-pm"><span class="x-pd x-on" style="--p:url(img/hx/cat-fish.webp)"><b>סלמון בעשבי תיבול</b><small>ראשונה</small></span><span class="x-pd x-on" style="--p:url(img/hx/cat-steak.webp)"><b>אנטריקוט על הגריל</b><small>עיקרית</small></span><span class="x-pd x-on" style="--p:url(img/hx/cat-meat.webp)"><b>צלי בקר ותפוחי אדמה</b><small>עיקרית</small></span><span class="x-pd x-pk" style="--p:url(img/hx/cat-mousse.webp)"><b>מוס שוקולד</b><small>קינוח</small></span></div>
+          <div class="x-pm"><span class="x-pd x-on" data-lz="--p:url(img/hx/cat-fish.webp)"><b>סלמון בעשבי תיבול</b><small>ראשונה</small></span><span class="x-pd x-on" data-lz="--p:url(img/hx/cat-steak.webp)"><b>אנטריקוט על הגריל</b><small>עיקרית</small></span><span class="x-pd x-on" data-lz="--p:url(img/hx/cat-meat.webp)"><b>צלי בקר ותפוחי אדמה</b><small>עיקרית</small></span><span class="x-pd x-pk" data-lz="--p:url(img/hx/cat-mousse.webp)"><b>מוס שוקולד</b><small>קינוח</small></span></div>
           <span class="x-p-btn x-a">אישור התפריט</span><span class="x-p-btn x-b">התפריט אושר ✓</span>
           <div class="x-push"><span class="x-mono" style="background:#E3B35A;color:#4A0F24">ק</span><span><b>הקייטרינג · התפריט התקבל</b><small>420 מנות · נעדכן את המטבח</small></span></div>
         </div>
         <div class="x-pui x-sc x-gar" data-i="2"><div class="x-p-h x-dk"><small>המוסך · טויוטה קורולה 12-345-67</small><b class="x-o1">הרכב שלך בטיפול</b><b class="x-o2">הרכב מוכן לאיסוף</b></div>
-          <span class="x-pg-img" style="--p:url(img/hx/gar-engine1.webp)"><em>תמונה מהטיפול</em></span>
+          <span class="x-pg-img" data-lz="--p:url(img/hx/gar-engine1.webp)"><em>תמונה מהטיפול</em></span>
           <ul class="x-pst"><li class="x-ok">התקבל במוסך</li><li class="x-ok">אבחון</li><li class="x-cur">תיקון · החלפת רפידות</li><li class="x-nxt">מוכן לאיסוף</li></ul>
           <div class="x-pg-pay"><span>לתשלום</span><b>1,480 ₪</b></div>
           <span class="x-p-btn x-a x-gbtn">התשלום יתאפשר בסיום</span><span class="x-p-btn x-b x-gbtn2">תשלום מאובטח</span>
@@ -1186,9 +1186,9 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
           <div class="x-push"><span class="x-mono" style="background:#C9E0C6;color:#2E4A2B">ד</span><span><b>הנגרייה · ההתקנה נקבעה</b><small>יום ג' 09:00 · אבי ויוסי</small></span></div>
         </div>
         <div class="x-pui x-sc x-mov" data-i="4"><div class="x-p-h x-dk"><small>משלוח מס' 48213 · יעקב 12</small><b class="x-o1">המשלוח בדרך אליך</b><b class="x-o2">המשלוח נמסר</b></div>
-          <span class="x-pmap" style="--p:url(img/hx/map-rehovot.webp)"><i class="x-pin"></i><i class="x-ptruck"></i></span>
+          <span class="x-pmap" data-lz="--p:url(img/hx/map-rehovot.webp)"><i class="x-pin"></i><i class="x-ptruck"></i></span>
           <div class="x-peta"><span><small>הגעה משוערת</small><b class="x-o1">10:40</b><b class="x-o2">נמסר 10:38</b></span><span class="x-pdrv"><small>הנהג</small><b>רוני · רכב 3</b></span></div>
-          <span class="x-dph" style="--p:url(img/hx/mov-boxes2.webp)"><em>צילום המסירה · נחתם ע"י ר. כהן</em></span>
+          <span class="x-dph" data-lz="--p:url(img/hx/mov-boxes2.webp)"><em>צילום המסירה · נחתם ע"י ר. כהן</em></span>
           <div class="x-push"><span class="x-mono" style="background:#A3E635;color:#0B1437">ה</span><span><b>המשלוח נמסר</b><small>יעקב 12 · 10:38 · צילום מצורף</small></span></div>
         </div>
       </div></div></div>
@@ -1327,7 +1327,6 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
       <a class="btn pri" href="https://orhasefer.segalautomations.com" target="_blank" rel="noopener">לנסות את אור הספר</a>
       <a class="btn sec" href="https://alva.segalautomations.com" target="_blank" rel="noopener">לביקור בעלווה</a>
     </div>
-    <p class="wnote">השמות, התמונות והנתונים בפרויקטי הקונספט בדויים.</p>
   </div>
 </section>
 
@@ -1443,9 +1442,12 @@ function clear(){timers.forEach(clearTimeout);timers=[]}
 function phase(n){stage.classList.toggle('x-p1',n>=1);stage.classList.toggle('x-p2',n>=2);
   cards.forEach(c=>c.classList.toggle('x-on',+c.dataset.i===cur&&((n===1&&c.classList.contains('x-ta'))||(n===2&&c.classList.contains('x-tb')))));
   if(n===1&&cur===4)runTruck();if(n===2&&cur===4){cancelAnimationFrame(raf);truckAt(1)}}
+/* תמונות של סצנות שעוד לא הוצגו נטענות רק לפני שמגיעים אליהן */
+function lz(i){stage.querySelectorAll('.x-sc[data-i="'+i+'"] [data-lz]').forEach(e=>{e.setAttribute('style',e.dataset.lz);e.removeAttribute('data-lz')})}
 function go(i){
   clear();cur=i;const s=STEPS[i];stage.dataset.s=i;
   stage.querySelectorAll('.x-sc').forEach(el=>el.classList.toggle('x-on',+el.dataset.i===i));
+  lz(i);setTimeout(()=>lz((i+1)%STEPS.length),1500);
   $('hxt').textContent=s.t;$('hxh').textContent=s.h;
   hero.style.setProperty('--hc1',s.c1);hero.style.setProperty('--hc2',s.c2);
   [...chips.children].forEach((c,j)=>{c.classList.toggle('hx-dn',j<i);c.classList.toggle('hx-cu',j===i);c.classList.toggle('hx-hd',!playing);c.style.setProperty('--d',DUR+'ms');c.setAttribute('aria-current',j===i?'true':'false');const f=c.querySelector('i');if(j===i){f.style.animation='none';f.offsetWidth;f.style.animation=''}});

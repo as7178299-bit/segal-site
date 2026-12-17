@@ -29,9 +29,12 @@ function clear(){timers.forEach(clearTimeout);timers=[]}
 function phase(n){stage.classList.toggle('x-p1',n>=1);stage.classList.toggle('x-p2',n>=2);
   cards.forEach(c=>c.classList.toggle('x-on',+c.dataset.i===cur&&((n===1&&c.classList.contains('x-ta'))||(n===2&&c.classList.contains('x-tb')))));
   if(n===1&&cur===4)runTruck();if(n===2&&cur===4){cancelAnimationFrame(raf);truckAt(1)}}
+/* תמונות של סצנות שעוד לא הוצגו נטענות רק לפני שמגיעים אליהן */
+function lz(i){stage.querySelectorAll('.x-sc[data-i="'+i+'"] [data-lz]').forEach(e=>{e.setAttribute('style',e.dataset.lz);e.removeAttribute('data-lz')})}
 function go(i){
   clear();cur=i;const s=STEPS[i];stage.dataset.s=i;
   stage.querySelectorAll('.x-sc').forEach(el=>el.classList.toggle('x-on',+el.dataset.i===i));
+  lz(i);setTimeout(()=>lz((i+1)%STEPS.length),1500);
   $('hxt').textContent=s.t;$('hxh').textContent=s.h;
   hero.style.setProperty('--hc1',s.c1);hero.style.setProperty('--hc2',s.c2);
   [...chips.children].forEach((c,j)=>{c.classList.toggle('hx-dn',j<i);c.classList.toggle('hx-cu',j===i);c.classList.toggle('hx-hd',!playing);c.style.setProperty('--d',DUR+'ms');c.setAttribute('aria-current',j===i?'true':'false');const f=c.querySelector('i');if(j===i){f.style.animation='none';f.offsetWidth;f.style.animation=''}});

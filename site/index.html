@@ -1231,7 +1231,20 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
 /* משפט הסיום לפני יצירת הקשר: גדול ושקט, בלי הדגשה בצבע */
 .say{padding:0 0 clamp(48px,6vw,84px)}
 .say p{margin:0;text-align:center;font-size:clamp(30px,4.6vw,58px);font-weight:700;line-height:1.15;letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
-.say p span{color:var(--muted)}
+.say p .l2{color:var(--muted)}
+.say-dot{position:relative;display:inline-block;width:.24em;height:.24em;margin-inline-start:.06em;border-radius:50%;background:light-dark(#16A394,#3FD9C6);vertical-align:baseline}
+.say-dot::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid light-dark(#16A394,#3FD9C6);opacity:0}
+@media(prefers-reduced-motion:no-preference){
+  .say.js .l1,.say.js .l2{display:inline-block;opacity:0;transform:translateY(14px)}
+  .say.js .say-dot{transform:scale(0)}
+  .say.go .l1{animation:sayUp .7s cubic-bezier(.2,.8,.2,1) both}
+  .say.go .l2{animation:sayUp .7s cubic-bezier(.2,.8,.2,1) .55s both}
+  .say.go .say-dot{animation:sayDot .5s cubic-bezier(.3,1.6,.5,1) 1.25s both}
+  .say.go .say-dot::after{animation:sayPing 1.4s cubic-bezier(.2,.7,.3,1) 1.55s both}
+}
+@keyframes sayUp{to{opacity:1;transform:none}}
+@keyframes sayDot{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes sayPing{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(7)}}
 .tri-what{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:26px;padding:0 clamp(4px,1vw,12px)}
 .tri-what h3{margin:0 0 10px;font-size:16px;font-weight:700}
 .tri-what ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
@@ -1567,8 +1580,8 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
   </div>
 </section>
 
-<section class="say" aria-label="משפט סיום">
-  <div class="wrap"><p>אתה מנהל את העסק.<br><span>המערכת מנהלת את השאר.</span></p></div>
+<section class="say" id="say" aria-label="משפט סיום">
+  <div class="wrap"><p><span class="l1">אתה מנהל את העסק.</span><br><span class="l2">המערכת מנהלת את השאר<i class="say-dot" aria-hidden="true"></i><span class="sr">.</span></span></p></div>
 </section>
 
 <section class="blk" id="contact" aria-labelledby="conth" style="padding-top:0">
@@ -1628,6 +1641,7 @@ body.hxdark .top .btn.pri{background:#3FD9C6;color:#16202E}
 
 <script src="js/index-5.js?v=dae76707"></script>
 <script src="js/index-6.js?v=9634134d"></script><script src="js/index-7.js?v=3cd27be6"></script>
+<script src="js/index-8.js?v=a472c850"></script>
 <link rel="stylesheet" href="bot/segal-bot.css?v=983409cb">
 <script src="bot/segal-bot.js?v=0c9a2db3" defer></script>
 </body>
